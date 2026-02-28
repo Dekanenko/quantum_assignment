@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Task 2 — raw data provided by the assignee (too large for git)
+task_2/data/train.csv
+task_2/data/hidden_test.csv
+
+# Assignment brief
+*.docx

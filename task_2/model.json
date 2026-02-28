@@ -1,0 +1,13 @@
+{
+  "formula": "feature_6^2 + feature_7",
+  "features": [
+    {
+      "name": "6",
+      "power": 2
+    },
+    {
+      "name": "7",
+      "power": 1
+    }
+  ]
+}
