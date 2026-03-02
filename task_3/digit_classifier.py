@@ -19,7 +19,7 @@ class DigitClassifier:
     concrete classifier, keeping the public API identical regardless
     of the underlying model.
 
-    New algorithms can be added at runtime via ``register()``
+    New algorithms can be added at runtime via ``register()``.
     """
 
     _registry: Dict[str, Type[DigitClassificationInterface]] = {
